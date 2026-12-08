@@ -1,0 +1,22 @@
+{
+  "name": "ruweida",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "check": "node --check main.js && node --check db.js && node --check authStore.js && node --check statusViewer.js && node --check pairing.js && node --check dashboard.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^7.0.0-rc.9",
+    "better-sqlite3": "^12.5.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "pino": "^10.1.0",
+    "qrcode": "^1.5.4"
+  }
+}
